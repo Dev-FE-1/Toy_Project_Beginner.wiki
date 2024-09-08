@@ -19,3 +19,13 @@
 <img width="1453" alt="Screenshot 2024-09-08 at 11 06 27 AM" src="https://github.com/user-attachments/assets/314461f3-2bc5-44c9-a2ce-eefb21175945">
 
 ### 4. 브랜치 규칙에 따라 브랜치 이름 작성
+#### 브랜치 이름은 `컨벤션/기능-이슈번호`로 작성합니다. 작성 후 'Create branch source' 버튼을 클릭합니다
+<img width="1453" alt="Screenshot 2024-09-08 at 11 22 44 AM" src="https://github.com/user-attachments/assets/853050c8-9acd-4c65-b328-39d912137167">
+
+### 5. 'Branch source' 변경
+#### 셀렉트 박스를 선택하여 main -> develop으로 변경 후 'Create branch' 버튼을 클릭합니다
+<img width="1453" alt="Screenshot 2024-09-08 at 11 25 17 AM" src="https://github.com/user-attachments/assets/72ba5b86-8552-42a3-870e-6ff328f53b4b">
+
+### 6. 브랜치 생성 및 CLI 명령어 복사
+#### 브랜치가 생성되면, 나타나는 브랜치 이동 명령어를 복사 아이콘을 사용하여 CLI(터미널) 창에 붙여넣습니다
+<img width="1453" alt="Screenshot 2024-09-08 at 11 27 03 AM" src="https://github.com/user-attachments/assets/de51ac10-56a7-4696-aa3b-e3dfdc82a5ae">
