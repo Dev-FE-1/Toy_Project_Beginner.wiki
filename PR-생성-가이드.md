@@ -1,3 +1,13 @@
+### 0. 로컬에서 push
+`git add .`
+
+`git status`
+
+`git commit -m ""`
+
+`git push origin 브랜치명`
+
+
 ### 1.새로운 Pull Request 생성
 #### 브랜치 비교 후 New pull request 버튼을 클릭하여 새 Pull Request를 생성합니다.
 
