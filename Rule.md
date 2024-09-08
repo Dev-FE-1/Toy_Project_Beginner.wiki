@@ -21,7 +21,7 @@
 
 `git commit -m "feature: 다크모드 라이트모드 기능 개발"`
 
-#### keyword 예시
+### keyword 예시
 
 * feat: 새로운 기능 추가
 * fix: 버그 수정
